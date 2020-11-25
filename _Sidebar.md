@@ -1,1 +1,1 @@
-**[SRS](https://drive.google.com/file/d/1H752Pr8NDUt48XDCXWAUiMeJgRUTcRGm/view?usp=sharing)**
+**[SRS](https://github.com/Tushar-Faroque/Online-Blood-and-Organ-Bank/blob/main/SRS/CSE327_Software_Requirements_Specification.pdf)**
