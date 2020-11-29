@@ -66,7 +66,7 @@ In Python, single-quoted strings and double-quoted strings are the same.
 
 🔷 **Comments**<br/>
 
-**Block Comments**
+**Block Comments:**
 > Block comments generally apply to some (or all) code that follows them and are indented to the same level as that code.
 >> Each line of a block comment starts with a # and a single space (unless it is indented text inside the comment).<br/>
 <pre>
@@ -76,7 +76,7 @@ x = x + 1
 </pre>
 
 
-**Inline Comments**
+**Inline Comments:**
 > An inline comment is a comment on the same line as a statement.
 >> Inline comments should be separated by at least two spaces from the statement. They should start with a # and a single space.
 <pre>
@@ -87,22 +87,49 @@ x = x + 1                 # Compensate for border
 
 🔷 **Naming Conventions**<br/>
 
-**Class Names**<br/>
+**Class Names:**<br/>
 Class names should normally use the Pascal Casing convention.
 <pre>
 class DonateBlood:
-      blood_group = 'o+'
+      ...........
+
+class Person:
+      ......
 </pre>
 
+<br/>
 
-🔷 **Constants**
+**Variable Names:**<br/>
+Use a lowercase single letter, word, or words. Separate words with underscores to improve readability.
+<pre>
+x = 1, 
+course_name = 'CSE327',
+id = 10214011
+</pre>
 
-🔷 ****
+<br/>
 
-🔷 ****
+**Constants Name:**<br/>
+Use an uppercase single letter, word, or words. Separate words with underscores to improve readability.
+<pre>
+PI = 3.1416,
+TOTAL_NUMBER = 100
+</pre>
 
-🔷 ****
+<br/>
 
-🔷 ****
+**Methods Name:**<br/>
+Use a lowercase word or words. Separate words with underscores to improve readability.
+<pre>
+def print_something():
+    print('Hello World!')
+</pre>
 
-🔷 ****
+<br/>
+
+**Module Name:**<br/>
+Use a short, lowercase word or words. Separate words with underscores to improve readability.
+<pre>
+main.py
+settings.py
+</pre>
