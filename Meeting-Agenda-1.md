@@ -15,9 +15,9 @@
 
 **Decisions Needed**<br />
 ============<br /><br />
-⭐ Decision about the programming language that the team will use in the project.
+⭐ Decision about the **programming language** that the team will use in the project.
 
-⭐ Decision about the frameworks (for implementation purposes) that the team will use in the project.
+⭐ Decision about the **frameworks** (for implementation purposes) that the team will use in the project.
 
 <br />
 
@@ -32,6 +32,6 @@
 
 ⭐ Need GitHub wiki pages to document project details.
 
-⭐ Allocate one/two team members to check coding standards. They should come up with at-least 2 coding standards.
+⭐ Allocate one/two team members to check **coding standards**. They should come up with **at-least 2** coding standards.
 
-⭐ Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages, and disadvantages) for source code-level documentation.
+⭐ Allocate one/two team members to check **documentation tool(s)**. They should come up with **at-least 1/2** tools (with brief summary of the usage, advantages, and disadvantages) for source code-level documentation.
