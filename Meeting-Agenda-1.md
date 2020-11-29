@@ -25,8 +25,7 @@
 =========<br />
 
 ⭐ Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-Someone needs to create and invite other team members.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Someone needs to create and invite other team members.
 
 ⭐ Need a workspace in Slack project to track the time the team uses. Someone needs to create and invite team members (using email addresses).<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
