@@ -9,10 +9,13 @@
 > Use 4 spaces per indentation level.
 >> Add 4 spaces (an extra level of indentation) to distinguish arguments from the rest.
 
-<pre>def long_function_name(
-        var_one, var_two, var_three,
-        var_four):
-    print(var_one)</pre>
+<pre>def person(name, nid, phone, email):
+    print(name)</pre>
+
+<pre>if some_condition:
+        do this
+     else:
+        do that</pre>
 
 🔷 **Maximum Line Length**
 
