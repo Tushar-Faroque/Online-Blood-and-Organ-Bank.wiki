@@ -15,7 +15,8 @@
 
 **What is Decided**<br />
 ============<br />
-⭐ Decided about the **cooding standard** that the team will use in the project.
+
+⭐ Decided about the **coding standard** that the team will use in the project.
 
 ⭐ The team will use **Sphinx** for documenting in the project.
 
