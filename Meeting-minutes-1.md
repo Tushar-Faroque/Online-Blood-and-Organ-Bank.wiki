@@ -1,6 +1,6 @@
 **Date/Location:** 25-Nov-2020, Google meet
 
-**Attendees:** Md. Tarim Faroque Tushar(TF), Azmain Iktider(AI), Abdur Rab Dhuruba(ARD), Fatima Tuz Zohura (FTZ)
+**Attendees:** Md. Tarim Faroque Tushar(TF), Azmain Iktider(AI), Abdur Rab Dhruba(ARD), Fatima Tuz Zohura (FTZ)
 
 **Start Time:** [7:15]
 
