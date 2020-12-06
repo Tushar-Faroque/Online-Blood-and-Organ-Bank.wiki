@@ -9,6 +9,7 @@
 
 ⭐ We will be going to complete the use case diagram with details of it and the database schema.
 
+⭐ The deadline will be on the 10th of December to complete it.
 
 <br />
 
