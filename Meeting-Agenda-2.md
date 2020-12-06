@@ -4,7 +4,7 @@
 
 <br />
 
-## Information Updates/Reminders <br />
+**Information Updates/Reminders**<br />
 ================================<br />
 
 ⭐ We will be going to complete the use case diagram with details of it and the database schema.
@@ -13,7 +13,7 @@
 
 <br />
 
-## What is Decided <br />
+**What is Decided**<br />
 ================<br /><br />
 ⭐ Decided about the **cooding standard** that the team will use in the project.
 
@@ -21,10 +21,10 @@
 
 <br />
 
-## Task to be Completed <br />
+**Task to be Completed**<br />
 =====================<br />
 
-⭐ Two members will be allocated for creating Use Diagram.
+⭐ Two members will be allocated for creating Use Case Diagram.
 
 ⭐ Three members will be allocated to write up the Use Case details.
 
