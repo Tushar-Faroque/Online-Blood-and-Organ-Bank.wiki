@@ -5,7 +5,7 @@
 <br />
 
 **Information Updates/Reminders**<br />
-================================<br />
+=====================<br />
 
 ⭐ We will be going to complete the use case diagram with details of it and the database schema.
 
@@ -14,7 +14,7 @@
 <br />
 
 **What is Decided**<br />
-================<br /><br />
+============<br />
 ⭐ Decided about the **cooding standard** that the team will use in the project.
 
 ⭐ The team will use **Sphinx** for documenting in the project.
@@ -22,7 +22,7 @@
 <br />
 
 **Task to be Completed**<br />
-=====================<br />
+==============<br />
 
 ⭐ Two members will be allocated for creating Use Case Diagram.
 
