@@ -16,7 +16,7 @@
 * Research at least two Coding standard
 * Research at least one Documentation tool (two if possible)
 
-| Action | Allocated team member(s) | deadline |
+| Action | Allocated team member(s) | Deadline |
 | ---| --- | --- |
 | Coding Standard | TF, ARD | 29/11/2020 |
 | Documentation Tool | AI, FTZ | 29/11/2020 |
