@@ -20,7 +20,7 @@ Actions
 
 | Action | Allocated Team Member(s) | Deadline |
 | ---| --- | --- |
-| Use Case Diagram |  TF, ARD | 10/12/2020 |
-| Use Case Details |  AI,FTZ | 10/12/2020 |
-| Database Schema |  TF, ARD,AI, FTZ | 10/12/2020 |
+| Use Case Diagram |  TF, ARD | 12/12/2020 |
+| Use Case Details |  AI,FTZ | 12/12/2020 |
+| Database Schema |  TF, ARD,AI, FTZ | 12/12/2020 |
 
