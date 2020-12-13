@@ -71,14 +71,14 @@ or, text.
 email or, text.
 
 **Exception:**
-4. Too many server requests are not controllable for the server.
-5. Too many users at the same time can cause server traffic.
-6. User Input error.
+1. Too many server requests are not controllable for the server.
+2. Too many users at the same time can cause server traffic.
+3. User Input error.
 
 **Precondition:**
-4. Users should have an internet connection.
-5. Users are familiar with web browsing and can interact with the website.
-6. Users should know how to give information.
+1. Users should have an internet connection.
+2. Users are familiar with web browsing and can interact with the website.
+3. Users should know how to give information.
 
 **Postcondition:**
 * Successful: The user can get the result of the blood match.
@@ -97,14 +97,14 @@ testing through an email or, text.
 4. After the physical test, the user will be notified of the donating process by the system.
 
 **Exception:**
-7. Too many server requests are not controllable for the server.
-8. Too many users at the same time can cause server traffic.
-9. User Input error.
+1. Too many server requests are not controllable for the server.
+2. Too many users at the same time can cause server traffic.
+3. User Input error.
 
 **Precondition:**
-7. Users should have an internet connection.
-8. Users are familiar with web browsing and can interact with the website.
-9. Users should know how to give information.
+1. Users should have an internet connection.
+2. Users are familiar with web browsing and can interact with the website.
+3. Users should know how to give information.
 
 **Postcondition:**
 * Successful: The user can get the result of the donation.
