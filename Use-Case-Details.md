@@ -217,9 +217,10 @@ testing through an email or, text.
 1. Users can view the login page.
 
 **Exception:**
-* Handling unregistered users & redirecting them to register page.
+* Handling unregistered users & redirecting them to the register page.
+* Redirect the unregistered users to the register page.
 
-Precondition:
+**Precondition:**
 1. Doctors have a device with internet connectivity.
 1. Users have a device with internet connectivity.
 
@@ -227,7 +228,6 @@ Precondition:
 * Successful: Doctors, Users, Hospital login to the site.
 * Unsuccessful: Due to network error or internet connectivity, users, doctors are unable to log in.
 
-**Exception:**
-* Redirect the unregistered users to the register page.
+
  
 
