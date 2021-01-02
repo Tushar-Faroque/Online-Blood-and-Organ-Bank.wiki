@@ -21,8 +21,8 @@ Actions
 | Coding for the "Get Blood" function. | FTZ | 15/01/2021 |
 | Coding for the "Donate Organ" function. | AI | 15/01/2021 |
 | Coding for the "Get Organ" function. | FTZ | 15/01/2021 |
-| Coding for the "Get Advice as Doctor" function. | ARD | 15/01/2021 |
-| Coding for the "Give Advice as Normal Patient" function. | ARD | 15/01/2021 |
+| Coding for the "Give Advice as Doctor" function. | ARD | 15/01/2021 |
+| Coding for the "Get Advice as Normal Patient" function. | ARD | 15/01/2021 |
 | Coding for the "Payment" function. | TF | 15/01/2021 |
 | Coding for the "Online Blood Test" function. | TF | 15/01/2021 |
 
