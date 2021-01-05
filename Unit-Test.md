@@ -1,14 +1,15 @@
-PYtest - Python Unit testing framework
+pytest - Python Unit testing framework
 =====================================
 
-[Python Unit Test Module: PYtest](https://docs.pytest.org/en/stable/)
+[Python Unit Test Module : pytest](https://docs.pytest.org/en/stable/)
 
 
 Overview:
 =========
-Pytest is a testing framework based on python. Pytest is mainly used for API testing even
-though we can use PYtest to write simple to complex tests.
-Pytest can run multiple tests in parallel, which reduces the execution time of the test suite 
+pytest is a testing framework based on python. It is mainly used for API testing even
+though we can use pytest to write simple to complex tests.
+
+It can run multiple tests in parallel, which reduces the execution time of the test suite 
 and it has its own way to detect the test file and test functions automatically, if not mentioned explicitly.
 It allows to skip a subset of the tests during execution and allows to run a subset of the entire test suite.
 
@@ -19,7 +20,7 @@ Software test fixtures initialize test functions. They provide a fixed baseline 
 reliably and produce consistent, repeatable, results. Initialization may setup services, state, or other
 operating environments. 
 
-PYTest fixtures have explicit names and are activated by declaring their use from test functions,
+pytest fixtures have explicit names and are activated by declaring their use from test functions,
 modules, classes, or whole projects.
 
 Its fixtures are implemented in a modular manner, as each fixture name triggers a fixture function
@@ -29,20 +30,21 @@ Test Case :
 ============
 
 A test case is the individual unit of testing. It checks for a specific response to a particular set of inputs.
-It’s meant for leveraging existing unittest-based test suites to use PYtest as a test runner and also allow to
+It’s meant for leveraging existing unittest-based test suites to use pytest as a test runner and also allow to
 incrementally adapt the test suite to take full advantage of PYtest’s features.
 
-PYtest will automatically collect unittest. TestCase subclasses and their test methods in test_*.py or *_test.py files.
+pytest will automatically collect unittest. TestCase subclasses and their test methods in test_*.py or *_test.py files.
 
 
 Test suite: 
 ===========
 A test suite is a collection of test cases, test suites, or both. It is used to aggregate tests that 
 should be executed together.
-Pytest can be used with most existing test suites, but its behavior differs from other test runners such as
+
+pytest can be used with most existing test suites, but its behavior differs from other test runners such as
  nose or Python’s default unittest framework.
 
-Pytest provides two ways to run the subset of the test suite.
+pytest provides two ways to run the subset of the test suite.
 
 * It selects tests to run based on substring matching of test names 
 * It selects tests groups to run based on the markers applied.
@@ -61,9 +63,9 @@ pytest-runner may also be used to create standalone tests.
 Basic Example :
 --------------
 
-The PYtest module provides a rich set of tools for constructing and running tests.
+The pytest module provides a rich set of tools for constructing and running tests.
 
-Here is an example of PYtest unit test where it shows a wallet application that enables its users to add or spend money
+Here is an example of pytest unit test where it shows a wallet application that enables its users to add or spend money
 in the wallet. It will be modeled as a class with two instance methods: spend_cash and add_cash.
 ```
 # test_wallet.py
